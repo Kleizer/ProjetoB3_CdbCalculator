@@ -1,0 +1,55 @@
+<div class="main-container">
+  <div class="calculator-card">
+    <div class="header">
+      <h1>Calculadora CDB</h1>
+      <p>Simule o rendimento do seu investimento</p>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="calcular()" class="form-grid">
+      <div class="input-group">
+        <label for="initialValue">Valor Inicial (R$)</label>
+        <input id="initialValue"
+               type="number"
+               formControlName="initialValue"
+               placeholder="0,00"
+               [class.error]="form.get('initialValue')?.invalid && form.get('initialValue')?.touched">
+      </div>
+
+      <div class="input-group">
+        <label for="months">Prazo (meses)</label>
+        <input id="months"
+               type="number"
+               formControlName="months"
+               placeholder="Mínimo 2"
+               [class.error]="form.get('months')?.invalid && form.get('months')?.touched">
+      </div>
+
+      <button type="button"
+              (pointerdown)="calcular()"
+              [disabled]="form.invalid"
+              class="btn-calculate">
+        Calcular Investimento
+      </button>
+    </form>
+
+    <div *ngIf="resultado" class="result-container animate-fade-in">
+      <div class="result-divider"></div>
+
+      <div class="result-grid">
+        <div class="result-item">
+          <span>Valor Bruto</span>
+          <h2 class="gross-value">{{ resultado.grossAmount | currency:'BRL' }}</h2>
+        </div>
+
+        <div class="result-item">
+          <span>Valor Líquido</span>
+          <h2 class="net-value">{{ resultado.netAmount | currency:'BRL' }}</h2>
+        </div>
+      </div>
+
+      <div class="info-tag">
+        * Cálculo baseado nas taxas vigentes e impostos retidos na fonte.
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,155 @@
+:host {
+  display: block;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.calculator-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 450px;
+}
+
+.header h1 {
+  color: #1a2b4c;
+  margin: 0;
+  font-size: 24px;
+}
+
+.header p {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+  .input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+  }
+
+  .input-group input {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.2s;
+  }
+
+    .input-group input:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+
+    .input-group input.error {
+      border-color: #ef4444;
+    }
+
+.btn-calculate {
+  background-color: #0052cc;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+  .btn-calculate:hover {
+    background-color: #0747a6;
+  }
+
+  .btn-calculate:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+  }
+
+/* Resultados */
+.result-container {
+  margin-top: 32px;
+}
+
+.result-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin-bottom: 24px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  text-align: center;
+}
+
+.result-item span {
+  font-size: 12px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.result-item h2 {
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+.gross-value {
+  color: #1e293b;
+}
+
+.net-value {
+  color: #10b981;
+}
+/* Verde para o valor líquido */
+
+.info-tag {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 24px;
+  text-align: center;
+}
+
+/* Animação suave */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
