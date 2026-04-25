@@ -1,0 +1,93 @@
+# ============================================
+#  .NET
+# ============================================
+
+# Build
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# Publicação
+publish/
+*.pubxml
+*.pubxml.user
+
+# Cobertura de código
+TestResults/
+coverage-report/
+*.cobertura.xml
+*.coverage
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+
+# Logs
+*.log
+*.trx
+
+# Secrets / configurações locais
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+
+# ============================================
+#  Angular
+# ============================================
+
+# Dependências
+node_modules/
+
+# Build
+dist/
+.angular/
+
+# Cache
+.cache/
+.npm/
+.eslintcache
+
+# Environments (manter apenas o template, não valores reais se houver secrets)
+# src/environments/environment.prod.ts  ← descomente se tiver dados sensíveis em prod
+
+# ============================================
+#  Sistema Operacional
+# ============================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# ============================================
+#  IDEs
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (Rider)
+.idea/
+*.iml
+
+# ============================================
+#  Misc
+# ============================================
+
+*.bak
+*.tmp
+*.temp
